@@ -1,0 +1,401 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+*
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* border: 1px solid red; */
+}
+body
+{
+    overflow-x: hidden;
+}
+main
+{
+    overflow-x: hidden;
+}
+
+/* Common Element */
+img
+{
+    max-width: 100%;
+}
+
+a:hover
+{
+    background-color: gainsboro;
+}
+.banner_text h1
+{
+    position: absolute;
+    top: 40%;
+    left: 50px;
+    font-size: 40px;
+    text-transform: capitalize;
+    font-weight: 100;
+    font-family: serif;
+    margin: 10px 0;
+}
+h2
+{
+    max-width: 681px;
+}
+
+/* Common class */
+.section_padding
+{
+    padding-top: 128px;
+    padding-bottom: 128px;
+}
+.section_padding_small
+{
+    padding-top: 64px;
+    padding-bottom: 64px;
+}
+.common-btn
+{
+    color: white;
+    background-color: #36392E;
+}
+/* Banner */
+.banner-top
+{
+    background-color: #C3A38E;
+    padding: 5px 0;
+}
+.banner-img
+{
+    position: relative;
+}
+.banner .banner_text .para1
+{
+    font-size: 25px;
+    position: absolute;
+    top: 25%;
+    left: 5%;
+    max-width: 655px;
+    letter-spacing: 2px;
+    margin: 10px 0;
+}
+.banner_text .para2
+{
+    position: absolute;
+    top: 55%;
+
+    max-width: 528px;
+    padding: 0 68px;
+}
+.btn1
+{
+    position: absolute;
+    top: 80%;
+    left: 50px;
+    padding: 10px 30px;
+}
+/*jewellery_chain */
+.jewel-chain
+{
+    position: relative;
+}
+.jewel-chain_text
+{
+    position: absolute;
+    top: 30%;
+    left: 15%;
+}
+.jewel-chain_text .para
+{
+    max-width: 708px;
+}
+.jewel-chain_text span
+{
+    position: absolute;
+    left: 30%;
+}
+/* Footer */
+.footer_area
+{
+    background-color: #2E394B;
+}
+.footer_area .footer-title
+{
+    font-family: serif;
+    font-weight: 300;
+}
+.active
+{
+    font-family: sans-serif;
+    font-weight: 100 !important;
+    white-space: nowrap;
+    max-width: 600px;
+    line-height: 2;
+}
+.active1
+{
+    white-space: normal;
+}
+form input,
+#msg{
+    width:100%;
+    padding:10px;
+    border:1px solid #ccc;
+}
+
+/* Responsive */
+
+body{
+    overflow-x:hidden;
+}
+
+/* Common Responsive */
+.banner-img img,
+.jewel-chain img{
+    width:100%;
+    display:block;
+}
+
+/* XS */
+@media(max-width:575px){
+
+    .head p{
+        font-size:11px;
+        margin:0;
+    }
+
+    .input-group{
+        width:100%;
+    }
+
+    .up-nav{
+        width:100%;
+    }
+
+    .banner-top p{
+        font-size:10px;
+        margin-left:10px !important;
+    }
+
+    .banner_text h1{
+        font-size:14px;
+        left:10px;
+        top:30%;
+        max-width:200px;
+    }
+
+    .banner_text .para1{
+        font-size:10px;
+        top:15%;
+    }
+
+    .banner_text .para2{
+        font-size:9px;
+        top:45%;
+        max-width:180px;
+        padding:0 10px;
+    }
+
+    .btn1{
+        top:72%;
+        left:10px;
+        padding:5px 10px;
+        font-size:10px;
+    }
+
+    .contact-info h2{
+        font-size:24px;
+    }
+
+    textarea{
+        width:100%;
+    }
+
+    .jewel-chain_text{
+        position:static;
+        background:#36392E;
+        padding:20px;
+        text-align:center;
+    }
+
+    .jewel-chain_text h3{
+        font-size:18px !important;
+    }
+
+    .jewel-chain_text .para{
+        font-size:11px !important;
+        margin:0 !important;
+    }
+
+    .jewel-chain_text span{
+    position:static;
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:10px;
+}
+
+    .footer_area .active1{
+        white-space:normal;
+    }
+}
+
+/* SM */
+@media(max-width:767px){
+
+    .navlogo,
+    .navicon{
+        display:none !important;
+    }
+
+    .lower_navbar ul{
+        display:none !important;
+    }
+
+    .toggler{
+        display:block !important;
+        font-size:28px;
+        margin-right:15px;
+    }
+
+    .banner_text h1{
+        font-size:18px;
+        top:35%;
+        left:15px;
+    }
+
+    .banner_text .para1{
+        font-size:12px;
+        top:20%;
+    }
+
+    .banner_text .para2{
+        font-size:11px;
+        max-width:250px;
+        padding:0 15px;
+    }
+
+    .btn1{
+        top:75%;
+        left:15px;
+        padding:6px 15px;
+        font-size:12px;
+    }
+
+    .jewel-chain{
+        position:relative;
+    }
+
+    .jewel-chain_text{
+        top:5%;
+        left:5%;
+        right:5%;
+    }
+
+    .jewel-chain_text h3{
+        font-size:22px !important;
+        text-align:center;
+    }
+
+    .jewel-chain_text .para{
+        font-size:12px !important;
+        max-width:100%;
+        margin:auto !important;
+    }
+
+    .jewel-chain_text span{
+        position:static;
+        display:flex;
+        justify-content:center;
+        flex-wrap:wrap;
+        gap:10px;
+    }
+}
+
+/* md */
+@media(max-width:991px){
+
+    .contact-info .row{
+        margin:0 !important;
+    }
+
+    .banner_text h1{
+        font-size:24px;
+        left:20px;
+        top:35%;
+    }
+
+    .banner_text .para1{
+        font-size:16px;
+        top:20%;
+    }
+
+    .banner_text .para2{
+        top:50%;
+        max-width:350px;
+        font-size:13px;
+        padding:0 20px;
+    }
+
+    .btn1{
+        top:75%;
+        left:20px;
+        padding:8px 20px;
+    }
+
+    .jewel-chain_text{
+        position:absolute;
+        top:10%;
+        left:5%;
+    }
+
+    .jewel-chain_text h3{
+        font-size:28px !important;
+        line-height:1.4 !important;
+    }
+
+    .jewel-chain_text .para{
+        font-size:14px !important;
+        margin:0 auto !important;
+    }
+
+    .jewel-chain_text span{
+        position:static;
+        display:flex;
+        justify-content:center;
+        gap:10px;
+    }
+}
+
+/* lg */
+@media(max-width:1199px){
+
+    .banner_text h1{
+        font-size:32px;
+        left:30px;
+    }
+
+    .banner_text .para2{
+        max-width:450px;
+        padding:0 30px;
+        font-size:14px;
+    }
+
+    .btn1{
+        top:75%;
+        left:30px;
+    }
+
+    .jewel-chain_text{
+        top:20%;
+        left:10%;
+    }
+
+    .jewel-chain_text h3{
+        font-size:35px !important;
+    }
+
+    .jewel-chain_text .para{
+        font-size:16px !important;
+    }
+}
+

@@ -1,0 +1,278 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+*
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* border: 1px solid red; */
+}
+body
+{
+    overflow-x: hidden;
+}
+main
+{
+    overflow-x: hidden;
+}
+
+/* Common Element */
+img
+{
+    max-width: 100%;
+}
+
+a:hover
+{
+    background-color: gainsboro;
+}
+h1
+{
+    position: absolute;
+    top: 25%;
+    left: 5%;
+    font-size: 60px;
+    text-transform: capitalize;
+    font-weight: 500;
+    max-width: 468px;
+    line-height: 1.5;
+    color: white;
+}
+
+/* Common class */
+.section_padding
+{
+    padding-top: 128px;
+    padding-bottom: 128px;
+}
+.section_padding_small
+{
+    padding-top: 64px;
+    padding-bottom: 64px;
+}
+.common-btn
+{
+    color: black;
+    background-color: white;
+}
+/* Banner */
+.banner-top
+{
+    background-color: #C3A38E;
+}
+/* Footer */
+.footer_area
+{
+    background-color: #2E394B;
+}
+.footer_area .footer-title
+{
+    font-family: serif;
+    font-weight: 300;
+}
+.active
+{
+    font-family: sans-serif;
+    font-weight: 100 !important;
+    white-space: nowrap;
+    max-width: 600px;
+    line-height: 2;
+}
+.active1
+{
+    white-space: nowrap;
+}
+
+/* Responsive */
+
+/* XS */
+
+@media screen and (max-width: 575px)
+{
+    /* navigation_bar */
+    .toggler
+    {
+        display: block;
+        font-size: 25px;
+    }
+    .upper_navbar
+    {
+        display: flex;
+        justify-content: space-between;
+    }
+    .navicon
+    {
+        display: none;
+    }
+    .navlogo
+    {
+        display: none;
+    }
+    .lower_navbar ul a
+    {
+        display: none;
+    }
+    .up_nav
+    {
+        display: flex;
+        justify-content: space-evenly;
+    }
+     /* Banner */
+    .banner-top p
+    {
+        font-size: 10px;
+    }
+    /* jewellery-category */
+    .jewellery-category
+    {
+        text-align: center;
+    }
+    /* Footer */
+    .footer_area
+    {
+        margin: 0 20px;
+    }
+}
+
+/* SM */
+@media screen and (max-width: 767px)
+{
+    /* Navigation_bar */
+    .toggler
+    {
+        display: block;
+        font-size: 25px;
+    }
+    .upper_navbar
+    {
+        display: flex;
+        justify-content: space-between;
+    }
+    .navicon
+    {
+        display: none;
+    }
+    .navlogo
+    {
+        display: none;
+    }
+    .lower_navbar ul a
+    {
+        display: none;
+    }
+    .up_nav
+    {
+        display: flex;
+        justify-content: space-evenly;
+    }
+     /* Banner */
+    .banner-top p
+    {
+        font-size: 10px;
+    }
+    /* jewellery-category */
+    .jewellery-category
+    {
+        text-align: center;
+    }
+    /* Footer */
+    .footer_area
+    {
+        margin: 0 20px;
+    }
+}
+
+/* md */
+@media screen and (max-width: 991px)
+{
+    /* Navigation_bar */
+    .toggler
+    {
+        display: block;
+        font-size: 25px;
+    }
+    .upper_navbar
+    {
+        display: flex;
+        justify-content: space-between;
+    }
+    .navicon
+    {
+        display: none;
+    }
+    .navlogo
+    {
+        display: none;
+    }
+    .lower_navbar ul a
+    {
+        display: none;
+    }
+    .up_nav
+    {
+        display: flex;
+        justify-content: space-evenly;
+    }
+     /* Banner */
+    .banner-top p
+    {
+        font-size: 10px;
+    }
+    /* jewellery-category */
+    .jewellery-category
+    {
+        text-align: center;
+    }
+    /* Footer */
+    .footer_area
+{
+    margin:0;
+}
+}
+
+/* lg */
+@media screen and (max-width: 1199px)
+{
+    /* Navigation_bar */
+    .toggler
+    {
+        display: block;
+        font-size: 25px;
+    }
+    .upper_navbar
+    {
+        display: flex;
+        justify-content: space-between;
+    }
+    .navicon
+    {
+        display: none;
+    }
+    .navlogo
+    {
+        display: none;
+    }
+    .lower_navbar ul a
+    {
+        display: none;
+    }
+    .up_nav
+    {
+        display: flex;
+        justify-content: space-evenly;
+    }
+     /* Banner */
+    .banner-top p
+    {
+        font-size: 10px;
+    }
+    /* jewellery-category */
+    .jewellery-category
+    {
+        text-align: center;
+    }
+    /* Footer */
+    .footer_area
+{
+    margin:0;
+}
+}

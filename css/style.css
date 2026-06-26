@@ -1,0 +1,745 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* border: 1px solid red; */
+}
+body
+{
+    overflow-x: hidden;
+}
+main
+{
+    overflow-x: hidden;
+}
+
+/* Common Element */
+img {
+    max-width: 100%;
+}
+
+a:hover {
+    background-color: gainsboro;
+}
+
+h1 {
+    position: absolute;
+    top: 25%;
+    left: 5%;
+    font-size: 60px;
+    text-transform: capitalize;
+    font-weight: 500;
+    max-width: 468px;
+    line-height: 1.5;
+    color: white;
+}
+
+/* Common class */
+.section_padding {
+    padding-top: 128px;
+    padding-bottom: 128px;
+}
+
+.section_padding_small {
+    padding-top: 64px;
+    padding-bottom: 64px;
+}
+
+.common-btn {
+    color: black;
+    background-color: white;
+}
+
+
+/* Banner */
+.banner-img {
+    position: relative;
+}
+
+
+.banner .banner_text .para {
+    color: white;
+    font-size: 20px;
+    position: absolute;
+    top: 45%;
+    left: 5%;
+    max-width: 655px;
+    line-height: 2;
+    margin: 10px 0;
+}
+
+.btn1 {
+    position: absolute;
+    bottom: 200px;
+    left: 5%;
+    padding: 15px;
+}
+
+.btn2 {
+    position: absolute;
+    bottom: 200px;
+    left: 15%;
+    padding: 15px;
+}
+
+/* Jewellery */
+.j-content {
+    background-color: #2E394B;
+}
+
+.jewel-content_title {
+    margin: 0 100px;
+    padding-top: 100px;
+}
+
+.read-btn {
+    margin: 0 100px;
+}
+
+/* Gold-section */
+.gold-content {
+    background: linear-gradient(90deg,
+            #D88A1E 0%,
+            #E6A43A 50%,
+            #F2C37A 100%);
+}
+
+.gold-content_title {
+    max-width: 281px;
+    font-size: 50px;
+    font-family: sans-serif;
+    margin: 50px 100px;
+    padding-top: 100px;
+}
+
+.gold-content_para {
+    margin: 25px 0;
+}
+
+/* Sale-time_analysis */
+.sale-time {
+    background-color: #EDDBC5;
+}
+
+.time-content_title {
+    font-family: serif;
+    font-weight: 100;
+}
+
+/* Jewel-images */
+.demo1 {
+    position: absolute;
+    top: 75%;
+    font-family: serif;
+    margin: 0 30px;
+    font-weight: 100;
+}
+
+.shop-btn1 {
+    position: absolute;
+    top: 86%;
+    right: 73%;
+}
+
+.shop-btn2 {
+    position: absolute;
+    top: 85%;
+    right: 50%;
+}
+
+/* Immitation-section */
+.i-content {
+    background-color: #2E394B;
+}
+
+.immitation-content_title {
+    margin: 0 100px;
+    padding-top: 100px;
+    max-width: 480px;
+    font-size: 50px;
+    font-weight: 300;
+    font-family: serif;
+}
+
+.immi-info {
+    min-height: 50vh;
+}
+
+.read-btn {
+    margin-left: 100px;
+}
+
+.shop_cust-btn {
+    margin: 0 100px;
+}
+
+/* Notice-section */
+.notice .card img {
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    margin: 0 auto;
+}
+
+/* Footer */
+.footer_area {
+    background-color: #2E394B;
+}
+
+.footer_area .footer-title {
+    font-family: serif;
+    font-weight: 300;
+}
+
+.active {
+    font-family: sans-serif;
+    font-weight: 100 !important;
+    white-space: nowrap;
+    max-width: 600px;
+    line-height: 2;
+}
+
+.active1 {
+    white-space: nowrap;
+}
+
+/* Responsive */
+
+/* XS */
+
+@media screen and (max-width: 575px) {
+
+    /* Navigation_bar */
+    .toggler {
+        display: block !important;
+        font-size: 25px;
+    }
+
+    .upper_navbar {
+        display: flex;
+        justify-content: space-between;
+    }
+
+    .navicon {
+        display: none;
+    }
+
+    .navlogo {
+        display: none !important;
+    }
+
+    .lower_navbar ul li {
+        display: none !important;
+    }
+
+    .up-nav {
+        display: flex;
+        justify-content: space-evenly;
+    }
+
+    /* Banner */
+    .banner-img {
+        position: relative;
+    }
+
+    .banner-img img {
+        width: 100%;
+        height: 250px;
+        object-fit: cover;
+    }
+
+    .banner_text h1 {
+        position: absolute;
+        top: 15px;
+        left: 15px;
+        font-size: 30px;
+        line-height: 1.1;
+        max-width: 180px;
+        color: #fff;
+    }
+
+    .banner .banner_text .para {
+        position: absolute;
+        top: 110px;
+        left: 15px;
+        font-size: 12px;
+        line-height: 1.4;
+        max-width: 180px;
+        color: #fff;
+    }
+
+    .btn1 {
+        position: absolute;
+        top: 190px;
+        left: 15px;
+        padding: 8px 12px;
+        font-size: 10px;
+        display: inline-block;
+    }
+
+    .btn2 {
+        display: none;
+    }
+
+    .banner_text img {
+        display: none;
+    }
+
+    /* jewellery_item */
+    .jewellery {
+        padding-top: 10px;
+        flex-direction: row;
+    }
+
+    /* Jewellery */
+    .jewel-content_title,
+    .immitation-content_title {
+        margin: 20px;
+        padding-top: 20px;
+        font-size: 28px !important;
+        line-height: 1.3;
+    }
+
+    .jewel-content_para,
+    .immitation-content_para {
+        margin: 20px;
+        width: auto;
+        font-size: 14px;
+    }
+
+    .read-btn,
+    .shop_cust-btn {
+        margin: 20px;
+        display: inline-block;
+    }
+
+    .jewel-content,
+    .immitation-content {
+        min-height: auto;
+        padding-bottom: 30px;
+    }
+
+    .jewel-img img,
+    .immitation-img img {
+        width: 100%;
+        height: auto;
+        display: block;
+    }
+}
+
+/* SM */
+@media screen and (max-width: 767px) {
+
+    /* header */
+    .toggler {
+        display: block;
+        font-size: 25px;
+    }
+
+    .upper_navbar {
+        display: flex;
+        justify-content: space-between;
+    }
+
+    .navicon {
+        display: none;
+    }
+
+    .navlogo {
+        display: none;
+    }
+
+    .lower_navbar ul a {
+        display: none;
+    }
+
+    .up_nav {
+        display: flex;
+        justify-content: space-evenly;
+    }
+
+    /* banner */
+
+    .banner-img {
+        min-height: 10vh;
+    }
+
+    .banner {
+        position: relative;
+    }
+
+    .btn1,
+    .btn2 {
+        position: absolute;
+        top: 80%;
+        left: 30%;
+        padding: 20px;
+    }
+
+    .banner_text {
+        line-height: 1.2;
+    }
+
+    /* style */
+    .style {
+        margin: 0;
+    }
+
+    /* jewellery */
+    .jewel-content_title,
+    .immitation-content_title {
+        margin: 20px;
+        padding-top: 20px;
+        font-size: 28px !important;
+        line-height: 1.3;
+    }
+
+    .jewel-content_para,
+    .immitation-content_para {
+        margin: 20px;
+        width: auto;
+        font-size: 14px;
+    }
+
+    .read-btn,
+    .shop_cust-btn {
+        margin: 20px;
+        display: inline-block;
+    }
+
+    .jewel-content,
+    .immitation-content {
+        min-height: auto;
+        padding-bottom: 30px;
+    }
+
+    .jewel-img img,
+    .immitation-img img {
+        width: 100%;
+        height: auto;
+        display: block;
+    }
+
+    /* special_gift */
+    .special_gift {
+        margin: 0;
+    }
+
+    /* gold */
+    .gold {
+        margin: 0;
+    }
+
+    .gold-img img {
+        height: 55vh;
+    }
+
+    .gold-content {
+        min-height: 55vh;
+    }
+
+    .gold-content_title {
+        margin: 0 20px;
+        padding-top: 10px;
+        font-size: 20px !important;
+    }
+
+    .gold-content_para {
+        margin-bottom: 100px;
+        text-align: center;
+    }
+
+    .gold {
+        position: relative;
+    }
+
+    .gold .read-btn {
+        width: 100px;
+        position: absolute;
+        top: 68%;
+        left: 10px;
+    }
+}
+
+/* md */
+@media screen and (max-width:991px) {
+
+    /* header */
+    .toggler {
+        display: block;
+        font-size: 25px;
+    }
+
+    .upper_navbar {
+        display: flex;
+        justify-content: space-between;
+    }
+
+    .navicon {
+        display: none;
+    }
+
+    .navlogo {
+        display: none;
+    }
+
+    .lower_navbar ul li {
+        display: none !important;
+    }
+
+    .lower_navbar li {
+        padding: 0 10px;
+    }
+
+    .up_nav {
+        display: flex;
+        justify-content: space-evenly;
+    }
+
+    /* banner */
+    .banner {
+        margin: 0 10px;
+    }
+
+    .banner-img {
+        min-height: 10vh;
+    }
+
+    .banner {
+        position: relative;
+    }
+
+    .btn1,
+    .btn2 {
+        position: absolute;
+        top: 80%;
+        left: 30%;
+        padding: 20px;
+    }
+
+    .banner_text {
+        line-height: 1.2;
+    }
+
+    /* style */
+    .style {
+        margin: 0;
+    }
+
+    /* jewellery */
+    .jewel-content_title,
+    .immitation-content_title {
+        margin: 20px;
+        padding-top: 20px;
+        font-size: 28px !important;
+        line-height: 1.3;
+    }
+
+    .jewel-content_para,
+    .immitation-content_para {
+        margin: 20px;
+        width: auto;
+        font-size: 14px;
+    }
+
+    .read-btn,
+    .shop_cust-btn {
+        margin: 20px;
+        display: inline-block;
+    }
+
+    .jewel-content,
+    .immitation-content {
+        min-height: auto;
+        padding-bottom: 30px;
+    }
+
+    .jewel-img img,
+    .immitation-img img {
+        width: 100%;
+        height: auto;
+        display: block;
+    }
+
+    /* special_gift */
+    .special_gift {
+        margin: 0 10px;
+    }
+
+    /* gold */
+    .gold {
+        margin: 0 15px;
+    }
+
+    .gold-img img {
+        height: 55vh;
+    }
+
+    .gold-content {
+        min-height: 55vh;
+    }
+
+    .gold-content_title {
+        margin: 0 20px;
+        padding-top: 10px;
+        font-size: 20px !important;
+    }
+
+    .gold-content_para {
+        margin-bottom: 100px;
+        text-align: center;
+    }
+
+    .gold {
+        position: relative;
+    }
+
+    .gold .read-btn {
+        width: 100px;
+
+        position: absolute;
+        top: 68%;
+        left: 10px;
+    }
+
+}
+
+/* lg */
+@media screen and (max-width:1199px) {
+
+    /* header */
+    .toggler {
+        display: none;
+        font-size: 25px;
+    }
+
+    .upper_navbar {
+        display: flex;
+        justify-content: space-between;
+    }
+
+    .navicon {
+        display: block;
+    }
+
+    .navlogo {
+        display: block;
+    }
+
+    .lower_navbar ul a {
+        display: block;
+    }
+
+    .up_nav {
+        display: flex;
+        justify-content: space-evenly;
+    }
+
+    /* banner */
+
+    .banner {
+        margin: 0 10px;
+    }
+
+    .banner-img {
+        min-height: 10vh;
+    }
+
+    .banner {
+        position: relative;
+    }
+
+    .btn1,
+    .btn2 {
+        position: absolute;
+        top: 80%;
+        left: 30%;
+        padding: 20px;
+    }
+
+    .banner_text {
+        line-height: 1.2;
+    }
+
+    /* style */
+    .style {
+        margin: 0 50px;
+    }
+
+    .jewel-content_title,
+    .immitation-content_title {
+        margin: 20px;
+        padding-top: 20px;
+        font-size: 28px !important;
+        line-height: 1.3;
+    }
+
+    .jewel-content_para,
+    .immitation-content_para {
+        margin: 20px;
+        width: auto;
+        font-size: 14px;
+    }
+
+    .read-btn,
+    .shop_cust-btn {
+        margin: 20px;
+        display: inline-block;
+    }
+
+    .jewel-content,
+    .immitation-content {
+        min-height: auto;
+        padding-bottom: 30px;
+    }
+
+    .jewel-img img,
+    .immitation-img img {
+        width: 100%;
+        height: auto;
+        display: block;
+    }
+
+    /* special_gift */
+    .special_gift {
+        margin: 0 20px;
+    }
+
+    /* gold */
+    .gold {
+        margin: 0 35px;
+    }
+
+    .gold-img img {
+        height: 55vh;
+    }
+
+    .gold-content {
+        min-height: 55vh;
+    }
+
+    .gold-content_title {
+        margin: 0 20px;
+        padding-top: 10px;
+        font-size: 20px !important;
+    }
+
+    .gold-content_para {
+        margin-bottom: 100px;
+        text-align: center;
+    }
+
+    .gold {
+        position: relative;
+    }
+
+    .gold .read-btn {
+        width: 100px;
+
+        position: absolute;
+        top: 68%;
+        left: 10px;
+    }
+}

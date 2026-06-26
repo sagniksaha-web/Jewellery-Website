@@ -1,0 +1,766 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jewellery Website</title>
+    <link rel="shortcut icon" href="./favicon/web-app-manifest-512x512.png" type="image/x-icon">
+    <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- Bootstrap CSS CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+</head>
+
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container-fluid">
+            <div class="bg-dark text-white text-center py-2 head">
+                <p>End Of Season Sale On Now! Until Dec 31st! <a href="#" class="text-white">Shop Sale</a></p>
+            </div>
+        </div>
+        <nav>
+            <div class="container-fluid">
+                <div class="upper_navbar w-100">
+                    <div class="d-flex justify-content-between up-nav">
+                        <div class="m-4">
+                            <div class="input-group flex-nowrap">
+                                <span class="input-group-text" id="addon-wrapping"><i
+                                        class="fa-brands fa-sistrix"></i></span>
+                                <input type="text" class="form-control border-0" placeholder="What are you looking for?"
+                                    aria-label="What are you looking for?" aria-describedby="addon-wrapping">
+                            </div>
+                        </div>
+
+                        <div class="p-2 navlogo d-none d-md-block">
+                            <a href="#"><img src="./images/jewellery_logo.png" alt=""></a>
+                        </div>
+
+                        <div class="p-5 fs-4 navicon d-none d-md-block d-sm-block">
+                            <a href="#"><i class="fa-regular fa-heart text-dark"></i></a>
+                            <a href="#"><i class="fa-solid fa-user text-dark"></i></a>
+                            <a href="#"><i class="fa-solid fa-basket-shopping text-dark"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <hr>
+            <div class="lower_navbar">
+                <div class="container">
+                    <ul class="d-flex justify-content-evenly list-unstyled mb-3">
+                        <a href="index.html" target= "_blank" class = "text-decoration-none text-dark">
+                            <li>Home</li>
+                        </a>
+                        <a href="#" class="text-decoration-none text-dark">
+                            <li>New Arrival!</li>
+                        </a>
+                        <a href="contact.html" target= "_blank" class = "text-decoration-none text-dark">
+                            <li>Best Seller</li>
+                        </a>
+                        <a href="#" class="text-decoration-none text-dark">
+                            <li>Necklaces</li>
+                        </a>
+                        <a href="#" class="text-decoration-none text-dark">
+                            <li>Earings</li>
+                        </a>
+                        <a href="#" class="text-decoration-none text-dark">
+                            <li>Bracelets</li>
+                        </a>
+                        <a href="#" class="text-decoration-none text-dark">
+                            <li>Anklets</li>
+                        </a>
+                        <a href="wishlist.html" target= "_blank" class = "text-decoration-none text-dark">
+                            <li>Gifting</li>
+                        </a>
+                        <a href="#" class="text-decoration-none text-dark">
+                            <li>9KT Fine Gold</li>
+                        </a>
+                        <a href="faq.html" target= "_blank" class = "text-decoration-none text-dark">
+                            <li>Sale</li>
+                        </a>
+                        <a href="about.html" target= "_blank" class = "text-decoration-none text-dark">
+                            <li>About Us</li>
+                        </a>
+                    </ul>
+                    <div class="toggler d-flex justify-content-end align-items-start d-block d-md-none">
+                        <i class="fa-solid fa-bars"></i>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main -->
+    <main>
+        <!-- Banner -->
+        <section class="banner">
+            <div class="container-fluid">
+                <div class="banner-img">
+                    <img src="./images/banner_image.png" alt="Banner Image">
+                    <div class="banner_text">
+                        <h1>modern jewellery for a timeless you</h1>
+                        <p class="para">From freshwater pearls to sleek necklaces, our pieces are designed to complement
+                            your
+                            individuality with elegance and grace.
+                        </p>
+                        <a href="#" class="btn1 common-btn text-decoration-none">SHOP NOW</a>
+                        <a href="#" class="btn2 common-btn text-decoration-none">SHOP BESTSELLERS</a>
+                        <img src="./images/banner_frame.png" alt="Banner Frame">
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Demefine Jewellery -->
+        <section class="jewellery_item section_padding_small">
+            <div class="container-fluid">
+                <div class="jewellery_item-title">
+                    <h2 class="mx-4">Everyday Demifine Jewellery</h2>
+                    <div class="jewellery">
+                        <ul class="d-flex list-unstyled">
+                            <li>
+                                <img src="./images/shop-all.png" alt="Shop All" class="img-fluid">
+                            </li>
+                            <li>
+                                <img src="./images/necklaces.png" alt="Necklace" class="img-fluid">
+                            </li>
+                            <li>
+                                <img src="./images/earings.png" alt="Earing" class="img-fluid">
+                            </li>
+                            <li>
+                                <img src="./images/rings.png" alt="Ring" class="img-fluid">
+                            </li>
+                            <li>
+                                <img src="./images/bracelets.png" alt="Bracelet" class="img-fluid">
+                            </li>
+                            <li>
+                                <img src="./images/anklets.png" alt="Anklet" class="img-fluid">
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Jewellery-style -->
+        <section class="jewellery_style section_padding_small">
+            <div class="container-fluid">
+                <div class="style">
+                    <h3 class="mx-4">Our Top Styles</h3>
+                    <div class="row g-3">
+
+                        <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+                            <div class="p-3">
+                                <div class="card">
+                                    <img src="./images/style1.png" class="card-img-top img-fluid" alt="Style 1">
+                                    <div class="card-body">
+                                        <p class="card-text text-center">
+                                            Lorem Ipsum
+                                        </p>
+                                        <p class="card-text text-center">Rs. 2,000</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+                            <div class="p-3">
+                                <div class="card">
+                                    <img src="./images/style2.png" class="card-img-top img-fluid" alt="Style 2">
+                                    <div class="card-body">
+                                        <p class="card-text text-center">
+                                            Lorem Ipsum
+                                        </p>
+                                        <p class="card-text text-center">Rs. 2,000</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+                            <div class="p-3">
+                                <div class="card">
+                                    <img src="./images/style3.png" class="card-img-top img-fluid" alt="Style 3">
+                                    <div class="card-body">
+                                        <p class="card-text text-center">
+                                            Lorem Ipsum
+                                        </p>
+                                        <p class="card-text text-center">Rs. 2,000</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-lg-3 col-md-4 col-sm-6 col-12">
+                            <div class="p-3">
+                                <div class="card">
+                                    <img src="./images/style4.png" class="card-img-top img-fluid" alt="Style 4">
+                                    <div class="card-body">
+                                        <p class="card-text text-center">
+                                            Lorem Ipsum
+                                        </p>
+                                        <p class="card-text text-center">Rs. 2,000</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Jewellery -->
+        <section class="jewellery section_padding_small">
+            <div class="container-fluid">
+                <div class="row g-0">
+                    <div class="col-lg-6 col-md-6 col-sm-6 col-12">
+                        <div class="jewel-img">
+                            <img src="./images/jewellery-img.png" alt="Jewellery" class="img-fluid">
+                        </div>
+                    </div>
+
+                    <div class="col-lg-6 col-md-6 col-sm-6 col-12">
+                        <div class="jewel-content j-content h-100">
+                            <p class="jewel-content_title  fs-1 text-light">
+                                Sustainably Sourced, Thoughtfully Made
+                            </p>
+                            <p class="jewel-content_para text-light text-center py-3">Every piece is ethically
+                                handcrafted
+                                with care for the environment
+                                and the artisans who create it.</p>
+                            <a href="#" class="read-btn common-btn px-3 py-2 text-decoration-none">READ MORE</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Special-gift -->
+        <section class="special_gift section_padding_small">
+            <div class="container-fluid">
+                <div class="special-title">
+                    <h4 class="text-capitalize">gifts for your special ones</h4>
+                    <div class="row g-0">
+
+                        <div class="col-lg-6 col-md-6 col-sm-6 col-12">
+                            <div class="p-1">
+                                <div class="card">
+                                    <img src="./images/gift-1.png" class="card-img-top img-fluid" alt="Gift 1">
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-6 col-md-6 col-sm-6 col-12">
+                            <div class="p-1">
+                                <div class="card">
+                                    <img src="./images/gift-2.png" class="card-img-top img-fluid" alt="Gift 2">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Gold-section -->
+        <section class="gold section_padding_small">
+            <div class="container-fluid">
+                <div class="row g-0 d-flex">
+                    <div class="col-lg-6 col-md-6 col-sm-6 col-12">
+                        <div class="gold-content h-100">
+                            <p class="gold-content_title  fs-1 text-light text-capitalize">
+                                Discover the Brilliance of 9kt Gold
+                            </p>
+                            <p class="gold-content_para text-light py-3">Every piece is ethically
+                                handcrafted
+                                with care for the environment
+                                and the artisans who create it.</p>
+                            <a href="#" class="read-btn common-btn px-3 py-2 text-decoration-none">READ MORE</a>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-6 col-md-6 col-sm-6 col-12">
+                        <div class="gold-img">
+                            <img src="./images/9kt-gold_img.png" alt="9kt-gold" class="img-fluid">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Sale-time_analysis -->
+        <section class="sale-time section_padding_small">
+            <div class="container-fluid">
+                <div class="row">
+                    <div class="col-lg-8 col-md-4 col-sm-6 col-12">
+                        <img src="./images/image1.png" alt="Image 1" class="img-fluid">
+                    </div>
+
+                    <div class="col-lg-4 col-md-4 col-sm-6 col-12">
+                        <div class="sale-content j-content">
+                            <p class="sale-content_title  fs-1 text-light p-3">Annual Sale</p>
+                            <p class="sale-content_para text-light px-5">Timeless pieces at unbeatable prices, but
+                                only for a limited time!</p>
+                            <a href="#"
+                                class="explore-btn common-btn p-2 m-2 text-decoration-none text-uppercase">Explore
+                                Now</a>
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4 col-md-4 col-sm-6 col-12">
+                        <div class="p-3">
+                            <img src="./images/image2.png" alt="Image 2" class="img-fluid">
+                        </div>
+                    </div>
+
+                    <div class="col-lg-4 col-md-4 col-sm-6 col-12">
+                        <div class="p-3">
+                            <div class="time-content j-content">
+                                <p class="time-content_title  fs-1 text-light p-3 text-uppercase text-center">ending
+                                    soon</p>
+                                <p class="time-content_para text-light p-2">
+                                <div class="container text-center text-light fs-4">
+                                    <div class="row">
+                                        <div class="col-4">
+                                            <p>06</p>
+                                            <p>Days</p>
+                                        </div>
+                                        <div class="col-4">
+                                            <p>16</p>
+                                            <p>Hours</p>
+                                        </div>
+                                        <div class="col-4">
+                                            <p>04</p>
+                                            <p>Minutes</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-4 col-sm-6 col-12">
+                        <div class="p-3">
+                            <img src="./images/image3.png" alt="Image 3" class="img-fluid">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Wear -->
+        <section class="wear section_padding_small">
+            <div class="container-fluid">
+                <div class="wear-part">
+                    <div class="wear-title">
+                        <h5 class="fs-1 mx-3 mb-5">For Every You</h5>
+                    </div>
+                    <div class="row g-4">
+                        <div class="col-lg-4 col-md-6 col-sm-6 col-12">
+                            <div class="p-3">
+                                <img src="./images/party-wear.png" alt="Party Wear" class="img-fluid">
+                            </div>
+                        </div>
+                        <div class="col-lg-4 col-md-6 col-sm-6 col-12">
+                            <div class="p-3">
+                                <img src="./images/daily-wear.png" alt="Daily Wear" class="img-fluid active">
+                            </div>
+                        </div>
+                        <div class="col-lg-4 col-md-6 col-sm-6 col-12">
+                            <div class="p-3">
+                                <img src="./images/office-wear.png" alt="Office Wear" class="img-fluid">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Logo-image -->
+        <div class="image1 section_padding_small">
+            <div class="container-fluid">
+                <div class="row d-flex justify-content-between text-center">
+                    <div class="col-lg-1 col-md-6 col-sm-6 col-12">
+                        <div class="p-3">
+                            <img src="./images/allure.png" alt="Allure" class="img-fluid">
+                        </div>
+                    </div>
+                    <div class="col-lg-1 col-md-6 col-sm-6 col-12">
+                        <div class="p-3">
+                            <img src="./images/marie-claire.png" alt="Marie Claire" class="img-fluid">
+                        </div>
+                    </div>
+                    <div class="col-lg-1 col-md-6 col-sm-6 col-12">
+                        <div class="p-3">
+                            <img src="./images/revolve.png" alt="Revolve" class="img-fluid">
+                        </div>
+                    </div>
+                    <div class="col-lg-1 col-md-6 col-sm-6 col-12">
+                        <div class="p-3">
+                            <img src="./images/vogue.png" alt="Vogue" class="img-fluid">
+                        </div>
+                    </div>
+                    <div class="col-lg-1 col-md-6 col-sm-6 col-12">
+                        <div class="p-3">
+                            <img src="./images/allure.png" alt="Allure" class="img-fluid">
+                        </div>
+                    </div>
+                    <div class="col-lg-1 col-md-6 col-sm-6 col-12">
+                        <div class="p-3">
+                            <img src="./images/marie-claire.png" alt="Marie Claire" class="img-fluid">
+                        </div>
+                    </div>
+                    <div class="col-lg-1 col-md-6 col-sm-6 col-12">
+                        <div class="p-3">
+                            <img src="./images/vogue.png" alt="Vogue" class="img-fluid">
+                        </div>
+                    </div>
+                    <div class="col-lg-1 col-md-6 col-sm-6 col-12">
+                        <div class="p-3">
+                            <img src="./images/revolve.png" alt="Revolve" class="img-fluid">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Jewel-images -->
+        <div class="image2 section_padding_small">
+            <div class="container-fluid">
+                <div class="row g-2 text-center">
+                    <div class="col-lg-6 col-md-6 col-sm-6 col-12">
+                        <div class="p-3 position-relative">
+                            <img src="./images/necklace-demo.png" alt="Necklace Demo" class="img-fluid">
+                            <p class="demo1 text-light text-capitalize fs-1">the pearl collection</p>
+                            <a href="#" class="shop-btn1 common-btn text-uppercase text-decoration-none p-1">shop
+                                collection</a>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6 col-sm-6 col-12">
+                        <div class="p-3 position-relative">
+                            <img src="./images/earing-demo.png" alt="Earing Demo" class="img-fluid">
+                            <a href="#" class="shop-btn2 common-btn text-uppercase text-decoration-none p-1">shop
+                                collection</a>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6 col-sm-6 col-12">
+                        <div class="p-3 position-relative">
+                            <img src="./images/wrist-demo.png" alt="Wrist Demo" class="img-fluid">
+                            <a href="#" class="shop-btn2 common-btn text-uppercase text-decoration-none p-1">shop
+                                collection</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Jewellery-card -->
+        <div class="image3 section_padding_small">
+            <div class="container-fluid">
+                <div class="row g-2 d-flex justify-content-evenly text-center">
+                    <div class="col-lg-4 col-md-6 col-sm-6 col-12">
+                        <div class="p-3">
+                            <div class="card border-0">
+                                <img src="./images/piece.png" class="card-img-top img-fluid" alt="Piece">
+                                <div class="card-body text-center">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <p class="card-text">
+                                    <p class="fs-5">"So Pretty!"</p>
+                                    <p class="px-1">The pieces are so comfortable to wear every day.
+                                        I have never felt more confident.
+                                    </p>
+                                    <p class="p-2">Jessica Smith</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 col-sm-6 col-12">
+                        <div class="p-3">
+                            <div class="card border-0">
+                                <img src="./images/pearl.png" class="card-img-top img-fluid" alt="Pearl">
+                                <div class="card-body text-center">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <p class="card-text">
+                                    <p class="fs-5">"Love Them"</p>
+                                    <p class="px-1">My pearl drop hoop earrings are beautiful.
+                                        I get so many compliments on them.
+                                    </p>
+                                    <p class="p-2">Carissa Johnson</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-4 col-md-6 col-sm-6 col-12">
+                        <div class="p-3">
+                            <div class="card border-0">
+                                <img src="./images/brand.png" class="card-img-top img-fluid" alt="Brand">
+                                <div class="card-body text-center">
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <p class="card-text">
+                                    <p class="fs-5 text-capitalize">"unmatched quality!"</p>
+                                    <p class="px-1">
+                                        My necklace and earrings still look
+                                        brand new after months of wearing them.
+                                    </p>
+                                    <p class="p-2">Rachel Jay</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- Immitation-section -->
+        <section class="immitation section_padding_small">
+            <div class="container-fluid">
+                <div class="row g-0">
+                    <div class="col-lg-6 col-md-6 col-sm-6 col-12">
+                        <div class="immitation-content i-content h-100">
+                            <p class="immitation-content_title text-light text-capitalize">Make it Uniquely
+                                yours
+                            </p>
+                            <p class="immitation-content_para text-light py-3">We offer engraving for a
+                                wide range of pieces. Personalize your jewelry by selecting our custom engraving
+                                option and entering your special message.</p>
+                            <a href="#" class="shop_cust-btn common-btn text-decoration-none">SHOP
+                                CUSTOMIZABLE</a>
+                        </div>
+                    </div>
+                    <div class="col-lg-6 col-md-6 col-sm-6 col-12">
+                        <div>
+                            <div class="immitation-img">
+                                <img src="./images/immitation.png" alt="Immitation" class="img-fluid w-100">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Design_shop -->
+        <section class="design-shop section_padding_small">
+            <div class="container-fluid">
+                <h6 class="fs-2 mx-3">Shop The Look</h6>
+                <div class="row g-2">
+                    <div class="col-lg-6 col-md-6 col-sm-6 col-12">
+                        <div class="p-3">
+                            <img src="./images/design1.png" alt="Design 1" class="img-fluid">
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6 col-sm-6 col-12">
+                        <div class="p-3">
+                            <div class="card border-0">
+                                <img src="./images/design2.png" class="card-img-top img-fluid" alt="Design 2">
+                                <div class="card-body">
+                                    <p class="card-text">Pearl Hoops</p>
+                                    <p>$12.95</p>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <span>5 Reviews</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-lg-3 col-md-6 col-sm-6 col-12">
+                        <div class="p-3">
+                            <div class="card border-0">
+                                <img src="./images/design3.png" class="card-img-top img-fluid" alt="Design 3">
+                                <div class="card-body">
+                                    <p class="card-text">Pearl Hoops</p>
+                                    <p>$12.95</p>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <i class="fa-solid fa-star"></i>
+                                    <span>5 Reviews</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Notice-section -->
+        <div class="notice section_padding_small">
+            <div class="container-fluid">
+                <div class="row d-flex justify-content-between">
+                    <div class="col-12 col-sm-6 col-lg-3 text-center">
+                        <div class="card border-0">
+                            <img src="./images/shipping.png" class="card-img-top img-fluid" alt="Shipping">
+                            <div class="card-body">
+                                <p class="card-text text-uppercase fs-4">Free Shipping</p>
+                                <p class="text-capitalize">On Orders Over $100 USD</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-sm-6 col-lg-3 text-center">
+                        <div class="card border-0">
+                            <img src="./images/buy-pay.png" class="card-img-top img-fluid" alt="Buy Pay">
+                            <div class="card-body">
+                                <p class="card-text text-uppercase fs-4">Buy Now, Pay Later</p>
+                                <p class="text-capitalize">pay in instalments using Afterpay</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="col-12 col-sm-6 col-lg-3 text-center">
+                        <div class="card border-0">
+                            <img src="./images/ethic.png" class="card-img-top img-fluid" alt="Ethic">
+                            <div class="card-body">
+                                <p class="card-text text-uppercase fs-4">ethically made</p>
+                                <p class="text-capitalize">Handmade in the UK</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-12 col-sm-6 col-lg-3 text-center">
+                        <div class="card border-0">
+                            <img src="./images/easy.png" class="card-img-top img-fluid" alt="Easy">
+                            <div class="card-body">
+                                <p class="card-text text-uppercase fs-4">easy returns</p>
+                                <p class="text-capitalize">90 day return policy</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    <!-- Footer -->
+    <footer>
+        <section class="footer_area section_padding_small">
+            <div class="container-fluid">
+                <div class="footer-part">
+                    <div class="footer-title">
+                        <p class="text-light text-center fs-3">Newsletter</p>
+                        <p class="text-light text-center text-capitalize">Be the first to know about our biggest and
+                            best sales.</p>
+                    </div>
+                    <div class="form-input">
+                        <div class="container-fluid">
+                            <div class="row text-center">
+                                <div class="col-12 col-sm-12 col-lg-3">
+                                    <div class="p-0"></div>
+                                </div>
+
+                                <div class="col-12 col-sm-6 col-lg-3">
+                                    <div class="p-2">
+                                        <form>
+                                            <div class="mb-5 border border-light">
+                                                <input type="email" class="form-control" id="exampleInputEmail1"
+                                                    aria-describedby="emailHelp" placeholder="Email@Example.Com">
+                                            </div>
+                                        </form>
+                                    </div>
+                                </div>
+
+                                <div class="col-12 col-sm-6 col-lg-3">
+                                    <div class="p-3">
+                                        <a href="#"
+                                            class="subscribe-btn common-btn text-decoration-none p-2 my-5">SUBSCRIBE
+                                            NOW</a>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="container-fluid">
+                        <div class="row text-center">
+                            <div class="col-12 col-sm-6 col-lg-3">
+                                <div class="p-3">
+                                    <ul class="text-light list-unstyled">
+                                        <li class="fw-lighter fs-5 active">Shop</li>
+                                        <a href="#" class="text-decoration-none text-light">
+                                            <li>Necklaces</li>
+                                        </a>
+                                        <a href="#" class="text-decoration-none text-light">
+                                            <li>Earings</li>
+                                        </a>
+                                        <a href="#" class="text-decoration-none text-light">
+                                            <li>Bracelets & Anklets</li>
+                                        </a>
+                                        <a href="#" class="text-decoration-none text-light">
+                                            <li>Sets</li>
+                                        </a>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="col-12 col-sm-6 col-lg-3">
+                                <div class="p-3">
+                                    <ul class="text-light list-unstyled">
+                                        <li class="fw-lighter fs-5 active">Company</li>
+                                        <a href="#" class="text-decoration-none text-light">
+                                            <li>About</li>
+                                        </a>
+                                        <a href="#" class="text-decoration-none text-light">
+                                            <li>Blog</li>
+                                        </a>
+                                        <a href="#" class="text-decoration-none text-light">
+                                            <li>Contact Us</li>
+                                        </a>
+                                        <a href="#" class="text-decoration-none text-light">
+                                            <li>FAQs</li>
+                                        </a>
+                                        <a href="#" class="text-decoration-none text-light">
+                                            <li>Wholesale</li>
+                                        </a>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="col-12 col-sm-6 col-lg-3">
+                                <div class="p-3">
+                                    <ul class="text-light list-unstyled">
+                                        <li class="fw-lighter fs-5 active">Policy</li>
+                                        <a href="#" class="text-decoration-none text-light">
+                                            <li>Shipping & Delivery Policy</li>
+                                        </a>
+                                        <a href="#" class="text-decoration-none text-light">
+                                            <li>Return & Exchange Policy</li>
+                                        </a>
+                                        <a href="#" class="text-decoration-none text-light">
+                                            <li>Lifetime Warranty Policy</li>
+                                        </a>
+                                        <a href="#" class="text-decoration-none text-light">
+                                            <li>Lifetime BuyBack Policy</li>
+                                        </a>
+                                        <a href="#" class="text-decoration-none text-light">
+                                            <li>Payment Policy</li>
+                                        </a>
+                                    </ul>
+                                </div>
+                            </div>
+                            <div class="col-12 col-sm-6 col-lg-3">
+                                <div class="p-3">
+                                    <ul class="text-light list-unstyled">
+                                        <li class="fw-lighter fs-5 active text-uppercase">demifine fashion pvt ltd</li>
+                                        <li>Registered address: Office No</li>
+                                        <li class="active1">501/502/503/504/505(A) 5th Floor, Verdant 84,</li>
+                                        <li>Plot 1, Lane Z, Koregaon Park, Pune,</li>
+                                        <li>Maharashtra, India, 411036.</li>
+                                        <a href="#" class="text-light"><i class="fa-brands fa-facebook-f mt-3"></i></a>
+                                        <a href="#" class="text-light"><i class="fa-brands fa-instagram"></i></a>
+                                        <a href="#" class="text-light"><i class="fa-brands fa-linkedin-in"></i></a>
+                                        <a href="#" class="text-light"><i class="fa-brands fa-youtube"></i></a>
+                                    </ul>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </footer>
+
+    <!-- Bootstrap Bundle with Popper -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous">
+        </script>
+</body>
+
+</html>

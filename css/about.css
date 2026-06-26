@@ -1,0 +1,537 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+*
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* border: 1px solid red; */
+}
+body
+{
+    overflow-x: hidden;
+}
+main
+{
+    overflow-x: hidden;
+}
+
+/* Common Element */
+img
+{
+    max-width: 100%;
+}
+
+a:hover
+{
+    background-color: gainsboro;
+}
+.banner_text h1
+{
+    position: absolute;
+    top: 40%;
+    left: 50px;
+    font-size: 40px;
+    text-transform: capitalize;
+    font-weight: 100;
+    font-family: serif;
+    margin: 10px 0;
+}
+h2
+{
+    max-width: 681px;
+}
+
+/* Common class */
+.section_padding
+{
+    padding-top: 128px;
+    padding-bottom: 128px;
+}
+.section_padding_small
+{
+    padding-top: 64px;
+    padding-bottom: 64px;
+}
+.common-btn
+{
+    color: white;
+    background-color: #36392E;
+}
+/* Banner */
+.banner-top
+{
+    background-color: #C3A38E;
+    padding: 5px 0;
+}
+.banner-img
+{
+    position: relative;
+}
+.banner .banner_text .para1
+{
+    font-size: 25px;
+    position: absolute;
+    top: 25%;
+    left: 5%;
+    max-width: 655px;
+    letter-spacing: 2px;
+    margin: 10px 0;
+}
+.banner_text .para2
+{
+    position: absolute;
+    top: 55%;
+
+    max-width: 528px;
+    padding: 0 68px;
+}
+.btn1
+{
+    position: absolute;
+    top: 80%;
+    left: 50px;
+    padding: 10px 30px;
+}
+/* Craft */
+.craft_para
+{
+    max-width: 491px;
+    margin-bottom: 30px;
+}
+.shop-btn
+{
+    text-decoration: none;
+    margin: 0 50px;
+    line-height: 2;
+    padding: 10px 10px;
+}
+/* Rating-section */
+.rate
+{
+    background-color: #EDDBC5;
+}
+/* Jewellery_design */
+.design_jewel-content
+{
+    background-color: #2E394B;
+}
+.design_jewel-content_title
+{
+    max-width: 480px;
+    padding: 10px 50px;
+}
+.design_jewel-content_para
+{
+    margin: 20px 40px;
+    max-width: 490px;
+    text-transform: capitalize;
+}
+/* Logo-design */
+.design-logo img
+{
+    width: 100px;
+}
+/* Glitter-section */
+.glitter-head
+{
+    font-family: serif;
+    font-weight: lighter;
+    line-height: 2;
+}
+.glitter-gift
+{
+    font-size: 35px
+}
+/* Notice-section */
+.notice .card img{
+    width: 60px;
+    height: 60px;
+    object-fit: cover;
+    margin: 0 auto;
+}
+/* Footer */
+.footer_area
+{
+    background-color: #2E394B;
+}
+.footer_area .footer-title
+{
+    font-family: serif;
+    font-weight: 300;
+}
+.active
+{
+    font-family: sans-serif;
+    font-weight: 100 !important;
+    white-space: nowrap;
+    max-width: 600px;
+    line-height: 2;
+}
+.active1
+{
+    white-space: normal;
+}
+
+/* Responsive */
+
+/* XS */
+
+@media screen and (max-width:575px)
+{
+    /* Navigation_bar */
+    
+    .lower_navbar ul a
+    {
+        display: none;
+    }
+    .up-nav
+    {
+        display: flex;
+        justify-content: space-evenly;
+    }
+    /* Banner */
+    .banner-img
+    {
+        position: relative;
+    }
+
+    .banner-img img
+    {
+        min-height: 250px;
+        object-fit: cover;
+    }
+
+    .banner_text .para1
+    {
+        position: absolute;
+        top: 20%;
+        left: 15px;
+        font-size: 10px;
+        margin: 0;
+    }
+
+    .banner_text h1
+    {
+        position: absolute;
+        top: 35%;
+        left: 15px;
+        font-size: 24px;
+        line-height: 1.2;
+        max-width: 220px;
+        margin: 0;
+    }
+
+    .banner_text .para2
+    {
+        position: absolute;
+        top: 65%;
+        left: 15px;
+        max-width: 220px;
+        padding: 0;
+        font-size: 10px;
+        line-height: 1.4;
+    }
+
+    .btn1
+    {
+        position: absolute;
+        top: 15px;
+        right: 15px;
+        left: auto;
+        padding: 8px 12px;
+        font-size: 10px;
+    }
+    .footer_area{
+    margin:0;
+}
+}
+
+/* SM */
+@media screen and (max-width: 767px)
+{
+    /* Navigation_bar */
+    
+    .lower_navbar ul a
+    {
+        display: none;
+    }
+    .up-nav
+    {
+        display: flex;
+        justify-content: space-evenly;
+    }
+    /* Banner */
+    .banner-img
+    {
+        position: relative;
+    }
+
+    .banner-img img
+    {
+        min-height: 250px;
+        object-fit: cover;
+    }
+
+    .banner_text .para1
+    {
+        position: absolute;
+        top: 20%;
+        left: 15px;
+        font-size: 10px;
+        margin: 0;
+    }
+
+    .banner_text h1
+    {
+        position: absolute;
+        top: 35%;
+        left: 15px;
+        font-size: 24px;
+        line-height: 1.2;
+        max-width: 220px;
+        margin: 0;
+    }
+
+    .banner_text .para2
+    {
+        position: absolute;
+        top: 65%;
+        left: 15px;
+        max-width: 220px;
+        padding: 0;
+        font-size: 10px;
+        line-height: 1.4;
+    }
+
+    .btn1
+    {
+        position: absolute;
+        top: 15px;
+        right: 15px;
+        left: auto;
+        padding: 8px 12px;
+        font-size: 10px;
+    }
+
+    .footer_area{
+    margin:0;
+}
+}
+
+/* md */
+@media screen and (max-width: 991px)
+{
+    /* Navigation_bar */
+    .toggler
+    {
+        display: block;
+        font-size: 25px;
+    }
+    .upper_navbar
+    {
+        display: flex;
+        justify-content: space-between;
+    }
+    .navicon
+    {
+        display: none;
+    }
+    .navlogo
+    {
+        display: none;
+    }
+    .lower_navbar ul a
+    {
+        display: none;
+    }
+    .up-nav
+    {
+        display: flex;
+        justify-content: space-evenly;
+    }
+    /* Banner */
+    .banner-img
+    {
+        position: relative;
+    }
+
+    .banner-img img
+    {
+        min-height: 250px;
+        object-fit: cover;
+    }
+
+    .banner_text .para1
+    {
+        position: absolute;
+        top: 20%;
+        left: 15px;
+        font-size: 10px;
+        margin: 0;
+    }
+
+    .banner_text h1
+    {
+        position: absolute;
+        top: 35%;
+        left: 15px;
+        font-size: 24px;
+        line-height: 1.2;
+        max-width: 220px;
+        margin: 0;
+    }
+
+    .banner_text .para2
+    {
+        position: absolute;
+        top: 65%;
+        left: 15px;
+        max-width: 220px;
+        padding: 0;
+        font-size: 10px;
+        line-height: 1.4;
+    }
+
+    .btn1
+    {
+        position: absolute;
+        top: 15px;
+        right: 15px;
+        left: auto;
+        padding: 8px 12px;
+        font-size: 10px;
+    }
+
+    .footer_area{
+    margin:0;
+}
+}
+
+/* lg */
+@media screen and (max-width: 1199px)
+{
+    /* Navigation_bar */
+    .toggler
+    {
+        display: block;
+        font-size: 25px;
+    }
+    .upper_navbar
+    {
+        display: flex;
+        justify-content: space-between;
+    }
+    .navicon
+    {
+        display: none;
+    }
+    .navlogo
+    {
+        display: none;
+    }
+    .lower_navbar ul a
+    {
+        display: none;
+    }
+    .up-nav
+    {
+        display: flex;
+        justify-content: space-evenly;
+    }
+    /* Banner */
+    .banner-top p
+    {
+        font-size: 10px;
+    }
+    .banner-img
+    {
+        position: relative;
+    }
+    .banner_text .para1
+    {
+        /* font-size: 20px; */
+        position: absolute;
+        top: 90%;
+        left: 50%;
+        
+    }
+    .para1,.para2
+    {
+        font-size: 10px;
+    }
+    .btn1
+    {
+        position: absolute;
+        top: 20%;
+        left: 50%;
+    }
+    .craft
+    {
+        margin: 0;
+    }
+    .rate
+    {
+        display: flex;
+        flex-direction: column;
+        margin: 0 30px;
+    }
+    .design-jewel
+    {
+        margin: 0 30px;
+    }
+    .design-jewel img
+    {
+        min-height: 105vh;
+    }
+    .design_jewel-content
+    {
+        position: relative;
+    }
+    .design_jewel-content_para
+    {
+        margin-bottom: 70px;
+    }
+    .design-jewel .read-btn
+    {
+        position: absolute;
+        top: 70%;
+    }
+
+    .design-logo
+    {
+        margin: 0 70px;
+        text-align: center;
+    }
+    .glitter
+    {
+        margin: 0 50px;
+        text-align: center;
+    }
+
+    .jewel-video
+    {
+        margin: 0 100px;
+        
+    }
+    
+    .team
+    {
+        margin: 0 30px;
+        
+    }
+
+    .image1
+    {
+        text-align: center;
+    }
+
+    .notice
+    {
+        text-align: center;
+    }
+
+    .footer_area{
+    margin:0;
+}
+}
